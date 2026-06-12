@@ -1,0 +1,6 @@
+Main Dataset: https://www.kaggle.com/datasets/mohammedtawfikmusaed/asthma-detection-dataset-version-2
+
+External Validation
+
+First Dataset: https://www.kaggle.com/datasets/vbookshelf/respiratory-sound-database
+Second Dataset: https://data.mendeley.com/datasets/p9z4h98s6j/1
