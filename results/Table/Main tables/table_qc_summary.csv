@@ -1,0 +1,10 @@
+Item,Value
+Total recordings,1211
+Number of classes,5
+Filename-derived identifier groups,58
+Duplicate audio files,24
+Duplicate audio groups,12
+Clipped recordings >1%,171
+Minimum duration (s),0.48
+Maximum duration (s),6.0
+Sample rates observed,"4000, 44100"

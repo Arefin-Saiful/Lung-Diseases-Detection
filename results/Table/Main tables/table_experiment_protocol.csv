@@ -1,0 +1,4 @@
+phase,data_split,purpose,touches_test_set
+Training,train,Parameter learning (gradient updates),False
+Validation,val,EarlyStopping monitor + restore_best_weights,False
+Evaluation,test,Final metric computation only (called once after training),True

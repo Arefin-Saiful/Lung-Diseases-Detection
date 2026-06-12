@@ -1,0 +1,4 @@
+protocol,split,n,n_classes,n_identifier_groups,duplicate_audio_files,clipped_gt_1pct
+main_recording_level,train,847,5,58,15,127
+main_recording_level,val,182,5,55,2,21
+main_recording_level,test,182,5,52,7,23

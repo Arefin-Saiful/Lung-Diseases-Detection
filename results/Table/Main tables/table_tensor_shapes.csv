@@ -1,0 +1,8 @@
+stage,layer_name,output_shape
+after_cnn_block3,full_mel_b3_drop,NOT FOUND ('Dropout' object has no attribute 'output_shape')
+after_bilstm,full_mel_bilstm_128x2,NOT FOUND ('Bidirectional' object has no attribute 'output_shape')
+after_attention,full_mel_temporal_attention,NOT FOUND ('AdditiveAttention' object has no attribute 'output_shape')
+after_handcrafted_branch,full_hand_drop2,NOT FOUND ('Dropout' object has no attribute 'output_shape')
+after_fusion_dense,full_fusion_dense_256,NOT FOUND ('Dense' object has no attribute 'output_shape')
+after_fusion_dropout,full_fusion_dropout,NOT FOUND ('Dropout' object has no attribute 'output_shape')
+classifier_output,full_class_probs,NOT FOUND ('Dense' object has no attribute 'output_shape')

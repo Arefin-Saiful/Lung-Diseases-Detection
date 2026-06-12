@@ -1,0 +1,5 @@
+,accuracy,accuracy,balanced_accuracy,balanced_accuracy,macro_f1,macro_f1,macro_roc_auc,macro_roc_auc,macro_pr_auc,macro_pr_auc,brier,brier,ece,ece
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,,,
+deep_attention_mel,0.8505,0.0221,0.817,0.0343,0.82,0.0316,0.9685,0.0048,0.8952,0.0151,0.2321,0.0251,0.0536,0.0119
+full_hybrid,0.878,0.0599,0.8594,0.0604,0.8571,0.0619,0.9785,0.0092,0.9285,0.0309,0.1844,0.0644,0.0426,0.0194

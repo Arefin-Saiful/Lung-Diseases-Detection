@@ -1,0 +1,6 @@
+,Asthma,Bronchial,COPD,Healthy,Pneumonia
+Asthma,35,1,2,3,2
+Bronchial,2,8,5,1,0
+COPD,0,0,58,1,1
+Healthy,0,3,2,13,2
+Pneumonia,5,0,1,0,37
