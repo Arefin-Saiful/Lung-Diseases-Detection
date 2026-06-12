@@ -1,0 +1,6 @@
+selected_index,filename,true_class,pred_class,confidence,selection_reason
+159,P38WheezingIU_186.wav,Asthma,Asthma,0.9942342638969421,correct_high_confidence
+140,P8BronchialSc_38.wav,Bronchial,Bronchial,0.9961973428726196,correct_high_confidence
+38,P27COPDMc_214.wav,COPD,COPD,0.9885969758033752,correct_high_confidence
+124,P1Healthy29S.wav,Healthy,Healthy,0.9853680729866028,correct_high_confidence
+112,P16Pneumonia66X.wav,Pneumonia,Pneumonia,0.9957736134529114,correct_high_confidence

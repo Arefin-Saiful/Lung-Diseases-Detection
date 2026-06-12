@@ -1,0 +1,6 @@
+index,true_class,pred_class,prob_pred,figure_path
+159,Asthma,Asthma,0.9942342638969421,/kaggle/working/xai_outputs_reviewer_ready/fig_gradcam_Asthma_pred_Asthma_159.png
+140,Bronchial,Bronchial,0.9961973428726196,/kaggle/working/xai_outputs_reviewer_ready/fig_gradcam_Bronchial_pred_Bronchial_140.png
+38,COPD,COPD,0.9885969758033752,/kaggle/working/xai_outputs_reviewer_ready/fig_gradcam_COPD_pred_COPD_38.png
+124,Healthy,Healthy,0.9853680729866028,/kaggle/working/xai_outputs_reviewer_ready/fig_gradcam_Healthy_pred_Healthy_124.png
+112,Pneumonia,Pneumonia,0.9957736134529114,/kaggle/working/xai_outputs_reviewer_ready/fig_gradcam_Pneumonia_pred_Pneumonia_112.png

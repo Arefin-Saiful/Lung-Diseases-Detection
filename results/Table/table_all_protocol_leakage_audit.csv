@@ -1,0 +1,7 @@
+protocol,duplicate_hash_train_val,duplicate_hash_train_test,duplicate_hash_val_test,identifier_overlap_train_val,identifier_overlap_train_test,identifier_overlap_val_test
+main_recording_level,2,7,0,55,52,50
+duplicate_removed_recording_level,0,0,0,55,50,48
+clipped_removed_recording_level,2,2,1,49,51,45
+duplicate_and_clipped_removed_recording_level,0,0,0,48,50,43
+filename_identifier_aware_split,4,4,0,0,0,0
+strict_identifier_aware_protocol,0,0,0,0,0,0

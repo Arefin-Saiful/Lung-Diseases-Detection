@@ -1,0 +1,9 @@
+Item,Status
+"Class labels use only Asthma, Bronchial, COPD, Healthy, Pneumonia",Check manually after figures are generated
+Handcrafted feature vector has 74 features,Check manually after figures are generated
+RMS energy and spectral rolloff included,Check manually after figures are generated
+"SHAP figures use real feature names, not Feature_109-style labels",Check manually after figures are generated
+Grad-CAM/IG applied to mel-spectrogram branch,Check manually after figures are generated
+SHAP applied to handcrafted-feature component,Check manually after figures are generated
+XAI not described as clinical validation,Check manually after figures are generated
+No external labels such as URTI/LRTI/Bronchiectasis appear in XAI figures,Check manually after figures are generated
