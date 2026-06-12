@@ -1,0 +1,5 @@
+Figure X. Grad-CAM visualization of representative held-out recording-level test examples. Heatmaps are overlaid on normalized mel-spectrograms and indicate spectro-temporal regions that most strongly influenced the Full Hybrid model prediction. These maps are post-hoc model-behaviour explanations and were not clinically validated by expert auscultation review.
+
+Figure Y. Integrated Gradients visualization of representative held-out recording-level test examples. Attribution maps are overlaid on normalized mel-spectrograms and indicate input regions contributing to the predicted class. These attributions are intended to support model transparency rather than provide clinical proof of respiratory biomarkers.
+
+Figure Z. SHAP analysis of the corrected 74-dimensional handcrafted acoustic-feature representation. Feature importance is reported for MFCC, zero-crossing rate, spectral centroid, spectral bandwidth, chroma, RMS energy, and spectral rolloff descriptors. SHAP was applied to the handcrafted-feature component and should be interpreted as feature-level model-behaviour analysis, not clinical validation.
